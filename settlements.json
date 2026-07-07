@@ -1,0 +1,134 @@
+[
+  {
+    "event_id": "evt_001",
+    "ticket_id": "T-1001",
+    "player_id": "player-1",
+    "draw_id": "DRAW-2026-0625",
+    "amount": 5.0,
+    "currency": "EUR",
+    "status": "settled",
+    "source": "terminal",
+    "created_at": 1000
+  },
+  {
+    "event_id": "evt_002",
+    "ticket_id": "T-1002",
+    "player_id": "player-2",
+    "draw_id": "DRAW-2026-0625",
+    "amount": 10.0,
+    "currency": "EUR",
+    "status": "settled",
+    "source": "payment_gateway",
+    "created_at": 1005
+  },
+  {
+    "event_id": "evt_003",
+    "ticket_id": "T-1003",
+    "player_id": "player-3",
+    "draw_id": "DRAW-2026-0625",
+    "amount": 7.5,
+    "currency": "EUR",
+    "status": "failed",
+    "source": "terminal",
+    "created_at": 1010
+  },
+  {
+    "event_id": "evt_004",
+    "ticket_id": "T-1004",
+    "player_id": "player-4",
+    "draw_id": "DRAW-2026-0626",
+    "amount": 25.0,
+    "currency": "EUR",
+    "status": "settled",
+    "source": "terminal",
+    "created_at": 1015
+  },
+  {
+    "event_id": "evt_002",
+    "ticket_id": "T-1002",
+    "player_id": "player-2",
+    "draw_id": "DRAW-2026-0625",
+    "amount": 10.0,
+    "currency": "EUR",
+    "status": "settled",
+    "source": "payment_gateway",
+    "created_at": 1005
+  },
+  {
+    "event_id": "evt_005",
+    "ticket_id": "T-1005",
+    "player_id": "player-5",
+    "draw_id": "DRAW-2026-0625",
+    "amount": 3.0,
+    "currency": "EUR",
+    "status": "reversed",
+    "source": "terminal",
+    "created_at": 1020
+  },
+  {
+    "event_id": "evt_006",
+    "ticket_id": "T-1006",
+    "player_id": "player-6",
+    "draw_id": "DRAW-2026-0625",
+    "amount": -1.0,
+    "currency": "EUR",
+    "status": "settled",
+    "source": "terminal",
+    "created_at": 1025
+  },
+  {
+    "event_id": "evt_007",
+    "ticket_id": "T-1007",
+    "player_id": "player-7",
+    "draw_id": "DRAW-2026-0626",
+    "amount": 12.5,
+    "currency": "USD",
+    "status": "settled",
+    "source": "terminal",
+    "created_at": 1030
+  },
+  {
+    "event_id": "evt_008",
+    "ticket_id": "T-1008",
+    "player_id": "player-8",
+    "draw_id": "DRAW-2026-0625",
+    "amount": 15.0,
+    "currency": "EUR",
+    "status": "settled",
+    "source": "terminal",
+    "created_at": 1035
+  },
+  {
+    "event_id": "evt_008",
+    "ticket_id": "T-1008",
+    "player_id": "player-8",
+    "draw_id": "DRAW-2026-0625",
+    "amount": 15.0,
+    "currency": "EUR",
+    "status": "settled",
+    "source": "terminal",
+    "created_at": 1035
+  },
+  {
+    "event_id": "evt_009",
+    "ticket_id": "T-1009",
+    "player_id": "",
+    "draw_id": "DRAW-2026-0625",
+    "amount": 2.0,
+    "currency": "EUR",
+    "status": "settled",
+    "source": "terminal",
+    "created_at": 1040
+  },
+  {
+    "event_id": "evt_010",
+    "ticket_id": "T-1010",
+    "player_id": "player-10",
+    "draw_id": "DRAW-2026-0626",
+    "amount": 4.0,
+    "currency": "EUR",
+    "status": "cancelled",
+    "source": "terminal",
+    "created_at": 1045
+  }
+]
